@@ -77,7 +77,7 @@ func _on_class_name_editing_completed(text:String) -> void:
 	StatusManager.is_editing = false
 
 
-func edit_teacher_name() -> void: ## 使这个 Tile 进入编辑课程名称
+func edit_teacher_name() -> void: ## 使这个 Tile 进入编辑教师名称
 	StatusManager.is_editing = true
 	
 	$CenterContainer/VBoxContainer/TeacherName.hide()
