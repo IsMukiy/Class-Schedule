@@ -1,0 +1,20 @@
+[gd_resource type="Theme" format=3 uid="uid://bsmtvl06kt2ok"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lex5s"]
+bg_color = Color(0.45926243, 0.89132965, 0.9908871, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ilkj8"]
+bg_color = Color(0.50950736, 0.5450761, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wskyi"]
+bg_color = Color(0.48705482, 0.5964365, 0.8356741, 1)
+
+[resource]
+TabContainer/colors/font_hovered_color = Color(0.95, 0.95, 0.95, 1)
+TabContainer/colors/font_selected_color = Color(1, 1, 1, 1)
+TabContainer/constants/tab_separation = 10
+TabContainer/font_sizes/font_size = 77
+TabContainer/styles/panel = SubResource("StyleBoxFlat_lex5s")
+TabContainer/styles/tab_hovered = SubResource("StyleBoxFlat_ilkj8")
+TabContainer/styles/tab_selected = SubResource("StyleBoxFlat_ilkj8")
+TabContainer/styles/tab_unselected = SubResource("StyleBoxFlat_wskyi")
