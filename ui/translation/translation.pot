@@ -1,6 +1,8 @@
 # LANGUAGE translation for Class Schedule for the following files:
 # res://ui/pc/main_ui_pc.tscn
 # res://ui/pc/class_schedule/day_show_pc.tscn
+# res://ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+# res://ui/pc/class_schedule/class_popup_menu_pc.tscn
 #
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
@@ -12,8 +14,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8-bit\n"
 
+
 #: ui/pc/main_ui_pc.tscn
 msgid "Class Schedule"
+msgstr ""
+
+#: ui/pc/main_ui_pc.tscn
+msgid "Homework Situation"
 msgstr ""
 
 #: ui/pc/class_schedule/day_show_pc.tscn
@@ -42,4 +49,36 @@ msgstr ""
 
 #: ui/pc/class_schedule/day_show_pc.tscn
 msgid "Sun"
+msgstr ""
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Copy"
+msgstr ""
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Paste"
+msgstr ""
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Cut"
+msgstr ""
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Select All"
+msgstr ""
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Undo"
+msgstr ""
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Redo"
+msgstr ""
+
+#: ui/pc/class_schedule/class_popup_menu_pc.tscn
+msgid "Rename This Class"
+msgstr ""
+
+#: ui/pc/class_schedule/class_popup_menu_pc.tscn
+msgid "Change the Teacher's Name"
 msgstr ""

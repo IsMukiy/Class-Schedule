@@ -22,6 +22,10 @@ msgstr ""
 msgid "Class Schedule"
 msgstr "课程表"
 
+#: ui/pc/main_ui_pc.tscn
+msgid "Homework Situation"
+msgstr "作业情况"
+
 #: ui/pc/class_schedule/day_show_pc.tscn
 msgid "Mon"
 msgstr "一"
@@ -49,3 +53,35 @@ msgstr "六"
 #: ui/pc/class_schedule/day_show_pc.tscn
 msgid "Sun"
 msgstr "日"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Copy"
+msgstr "复制"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Paste"
+msgstr "粘贴"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Cut"
+msgstr "剪切"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Select All"
+msgstr "全选"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Undo"
+msgstr "撤销"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Redo"
+msgstr "重做"
+
+#: ui/pc/class_schedule/class_popup_menu_pc.tscn
+msgid "Rename This Class"
+msgstr "重命名此课程"
+
+#: ui/pc/class_schedule/class_popup_menu_pc.tscn
+msgid "Change the Teacher's Name"
+msgstr "更改教师名称"

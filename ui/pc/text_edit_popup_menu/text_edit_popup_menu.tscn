@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cplxhs5jkoqg5"]
+
+[ext_resource type="Script" uid="uid://cqt2im70b2qn" path="res://ui/pc/text_edit_popup_menu/text_edit_popup_menu.gd" id="1_k3u6r"]
+
+[node name="TextEditPopupMenu" type="PopupMenu" unique_id=1219657471]
+auto_translate_mode = 1
+oversampling_override = 1.0
+size = Vector2i(110, 172)
+visible = true
+hide_on_checkable_item_selection = false
+item_count = 8
+item_0/text = "Copy"
+item_0/id = 0
+item_1/text = "Paste"
+item_1/id = 1
+item_2/text = "Cut"
+item_2/id = 2
+item_3/id = 3
+item_3/separator = true
+item_4/text = "Select All"
+item_4/id = 4
+item_5/id = 5
+item_5/separator = true
+item_6/text = "Undo"
+item_6/id = 6
+item_7/text = "Redo"
+item_7/id = 7
+script = ExtResource("1_k3u6r")
+
+[connection signal="id_pressed" from="." to="." method="_on_id_pressed"]
+[connection signal="popup_hide" from="." to="." method="_on_popup_hide"]

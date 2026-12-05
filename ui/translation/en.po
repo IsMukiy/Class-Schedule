@@ -22,6 +22,10 @@ msgstr ""
 msgid "Class Schedule"
 msgstr "Class Schedule"
 
+#: ui/pc/main_ui_pc.tscn
+msgid "Homework Situation"
+msgstr "Homework Situation"
+
 #: ui/pc/class_schedule/day_show_pc.tscn
 msgid "Mon"
 msgstr "Mon"
@@ -49,3 +53,35 @@ msgstr "Sat"
 #: ui/pc/class_schedule/day_show_pc.tscn
 msgid "Sun"
 msgstr "Sun"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Copy"
+msgstr "Copy"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Paste"
+msgstr "Paste"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Cut"
+msgstr "Cut"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Select All"
+msgstr "Select All"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Undo"
+msgstr "Undo"
+
+#: ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn
+msgid "Redo"
+msgstr "Redo"
+
+#: ui/pc/class_schedule/class_popup_menu_pc.tscn
+msgid "Rename This Class"
+msgstr "Rename This Class"
+
+#: ui/pc/class_schedule/class_popup_menu_pc.tscn
+msgid "Change the Teacher's Name"
+msgstr "Change the Teacher's Name"
