@@ -18,6 +18,7 @@ grow_vertical = 2
 script = ExtResource("1_sxohi")
 
 [node name="ClassPopupMenu-PC" parent="." unique_id=855985744 node_paths=PackedStringArray("tile_parent") instance=ExtResource("4_homh6")]
+visible = false
 tile_parent = NodePath("../TabContainer/ClassSchedule/MarginContainer/VBoxContainer/ScrollContainer/GridContainer")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1815727164]

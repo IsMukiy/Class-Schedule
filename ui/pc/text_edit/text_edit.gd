@@ -15,8 +15,12 @@ func _process(delta: float) -> void:
 		if Rect2(Vector2.ZERO,size).has_point(get_local_mouse_position()):
 			if !has_node("TextEditPopupMenu"):
 				self.add_child(load("res://ui/pc/text_edit_popup_menu/text_edit_popup_menu.tscn").instantiate())
-				get_node("TextEditPopupMenu").position = get_viewport().get_mouse_position()
-				get_node("TextEditPopupMenu").line_edit_node = self
+				var popup_menu_node = get_node("TextEditPopupMenu")
+				popup_menu_node.position = get_viewport().get_mouse_position()
+				if (popup_menu_node.position.y + popup_menu_node.size.y) > get_window().size.y: # 防止在底部时菜单被遮挡
+					popup_menu_node.position.y -= popup_menu_node.size.y
+		
+				popup_menu_node.line_edit_node = self
 	
 	if Input.is_action_just_pressed("pc_editing_completed"):
 		release_focus()

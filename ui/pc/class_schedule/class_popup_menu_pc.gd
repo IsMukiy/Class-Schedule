@@ -16,6 +16,10 @@ func init_and_show(tile_position:Vector2i) -> void:
 	current_tile_position = tile_position
 	
 	self.position = get_parent().get_viewport().get_mouse_position() # 使用当前场景的 Viewport 的 get_mouse_position()，否则会导致位置偏移（PopupMenu 自己就有一个 Viewport）
+	
+	if (self.position.y + self.size.y) > get_parent().get_window().size.y: # 防止在底部时菜单被遮挡
+		self.position.y -= self.size.y
+	
 	self.show()
 
 

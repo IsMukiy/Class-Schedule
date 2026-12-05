@@ -5,6 +5,7 @@
 [node name="ClassPopupMenu-PC" type="PopupMenu" unique_id=855985744]
 oversampling_override = 1.0
 size = Vector2i(563, 124)
+visible = true
 theme_override_font_sizes/font_size = 40
 item_count = 2
 item_0/text = "Rename This Class"
