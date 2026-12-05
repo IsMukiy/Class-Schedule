@@ -3,7 +3,7 @@ extends PanelContainer
 
 @export var name_of_this_class:String = "Class": ## 课程名称
 	set(value):
-		name_of_this_class = name
+		name_of_this_class = value
 		$CenterContainer/VBoxContainer/ClassName.text = value
 
 @export var teacher_name:String = "Teacher": ## 教师名称
