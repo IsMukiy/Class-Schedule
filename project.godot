@@ -23,6 +23,10 @@ config/custom_user_dir_name="IsMukiy/Class Schedule"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+ClassScheduleManager="*uid://bmy8a1lmj7bdb"
+
 [display]
 
 window/size/viewport_width=1920
