@@ -2,58 +2,187 @@
 
 [ext_resource type="Theme" uid="uid://cswhuscgwolxr" path="res://ui/theme/default/main_title.tres" id="1_0co4m"]
 [ext_resource type="Script" uid="uid://dpmyis4hhu6ig" path="res://ui/pc/main_ui_pc.gd" id="1_sxohi"]
-[ext_resource type="PackedScene" uid="uid://duk35uoe4iysx" path="res://ui/pc/class_schedule/week_pc.tscn" id="3_g3hbe"]
+[ext_resource type="Theme" uid="uid://bsmtvl06kt2ok" path="res://ui/theme/default/tab.tres" id="2_f5axm"]
+[ext_resource type="Script" uid="uid://c7uppmpo2y826" path="res://ui/pc/class_schedule/class_schedule.gd" id="3_i07t3"]
 [ext_resource type="PackedScene" uid="uid://cwgv70y13ccgc" path="res://ui/pc/class_schedule/day_show_pc.tscn" id="3_m5m0m"]
+[ext_resource type="PackedScene" uid="uid://bjc7vivyy73vx" path="res://ui/pc/class_schedule/class_popup_menu_pc.tscn" id="4_homh6"]
+[ext_resource type="PackedScene" uid="uid://djbr7gbliu0g4" path="res://ui/pc/class_schedule/class_tile_pc.tscn" id="5_homh6"]
 
 [node name="MainUI-PC" type="PanelContainer" unique_id=756687442]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_bottom = 51.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_sxohi")
 
+[node name="ClassPopupMenu-PC" parent="." unique_id=855985744 instance=ExtResource("4_homh6")]
+visible = false
+
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1815727164]
 layout_mode = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=390140184]
+[node name="TabContainer" type="TabContainer" parent="." unique_id=1254862212]
 layout_mode = 2
+theme = ExtResource("2_f5axm")
+current_tab = 0
+drag_to_rearrange_enabled = true
+tab_0/title = "Class Schedule"
+tab_1/title = "Homework Situation"
 
-[node name="ClassSchedule" type="VBoxContainer" parent="HBoxContainer" unique_id=486499176]
+[node name="ClassSchedule" type="VBoxContainer" parent="TabContainer" unique_id=486499176]
 layout_mode = 2
+script = ExtResource("3_i07t3")
+metadata/_tab_index = 0
+metadata/_tab_name = "Class Schedule"
 
-[node name="Label" type="Label" parent="HBoxContainer/ClassSchedule" unique_id=2131045907]
+[node name="Label" type="Label" parent="TabContainer/ClassSchedule" unique_id=2131045907]
+visible = false
 layout_mode = 2
 theme = ExtResource("1_0co4m")
 text = "Class Schedule"
 
-[node name="DayShow-PC" parent="HBoxContainer/ClassSchedule" unique_id=1983958517 instance=ExtResource("3_m5m0m")]
+[node name="DayShow-PC" parent="TabContainer/ClassSchedule" unique_id=1983958517 instance=ExtResource("3_m5m0m")]
 layout_mode = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="HBoxContainer/ClassSchedule" unique_id=891304964]
-custom_minimum_size = Vector2(1074, 150)
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="Day" type="VBoxContainer" parent="HBoxContainer/ClassSchedule/ScrollContainer" unique_id=2136471569]
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/ClassSchedule" unique_id=299992848]
+custom_minimum_size = Vector2(1100, 950)
 layout_mode = 2
 
-[node name="Week-PC" parent="HBoxContainer/ClassSchedule/ScrollContainer/Day" unique_id=229649314 instance=ExtResource("3_g3hbe")]
-custom_minimum_size = Vector2(1056, 150)
+[node name="GridContainer" type="GridContainer" parent="TabContainer/ClassSchedule/ScrollContainer" unique_id=2129712934]
+custom_minimum_size = Vector2(1100, 950)
+layout_mode = 2
+columns = 7
+
+[node name="Class-Tile-PC" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1633656310 instance=ExtResource("5_homh6")]
 layout_mode = 2
 
-[node name="Week-PC2" parent="HBoxContainer/ClassSchedule/ScrollContainer/Day" unique_id=187629383 instance=ExtResource("3_g3hbe")]
+[node name="Class-Tile-PC2" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=714547087 instance=ExtResource("5_homh6")]
 layout_mode = 2
 
-[node name="Week-PC3" parent="HBoxContainer/ClassSchedule/ScrollContainer/Day" unique_id=384894126 instance=ExtResource("3_g3hbe")]
+[node name="Class-Tile-PC3" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=632752864 instance=ExtResource("5_homh6")]
 layout_mode = 2
 
-[node name="Week-PC4" parent="HBoxContainer/ClassSchedule/ScrollContainer/Day" unique_id=737306801 instance=ExtResource("3_g3hbe")]
+[node name="Class-Tile-PC4" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=939601685 instance=ExtResource("5_homh6")]
 layout_mode = 2
 
-[node name="Week-PC5" parent="HBoxContainer/ClassSchedule/ScrollContainer/Day" unique_id=1504408075 instance=ExtResource("3_g3hbe")]
+[node name="Class-Tile-PC5" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1865025818 instance=ExtResource("5_homh6")]
 layout_mode = 2
 
-[node name="Week-PC6" parent="HBoxContainer/ClassSchedule/ScrollContainer/Day" unique_id=1511945300 instance=ExtResource("3_g3hbe")]
-custom_minimum_size = Vector2(0, 0)
+[node name="Class-Tile-PC6" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1430805204 instance=ExtResource("5_homh6")]
 layout_mode = 2
+
+[node name="Class-Tile-PC7" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1249828309 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC8" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1249184094 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC9" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=2034889216 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC10" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1051822907 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC11" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=811875460 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC12" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=261278183 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC13" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=774860544 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC14" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=2098828204 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC15" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=628873519 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC16" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1402667449 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC17" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=681599996 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC18" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=517847055 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC19" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1455544851 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC20" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=2133579738 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC21" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=919441507 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC22" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=749436763 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC23" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=191902817 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC24" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=612196665 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC25" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=550208880 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC26" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=116886319 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC27" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=49481016 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC28" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1211474366 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC29" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1328889944 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC30" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1447616719 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC31" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=316019695 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC32" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1929520369 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC33" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1942526646 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC34" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1188039444 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC35" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=162913477 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC36" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=374709229 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC37" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1255120252 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC38" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=71078884 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC39" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1430039139 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC40" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=332898047 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC41" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1824585175 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="Class-Tile-PC42" parent="TabContainer/ClassSchedule/ScrollContainer/GridContainer" unique_id=1143406201 instance=ExtResource("5_homh6")]
+layout_mode = 2
+
+[node name="HomeworkSituation" type="HBoxContainer" parent="TabContainer" unique_id=492168738]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+metadata/_tab_name = "Homework Situation"
