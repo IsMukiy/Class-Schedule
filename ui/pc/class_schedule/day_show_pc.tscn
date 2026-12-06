@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cwgv70y13ccgc"]
 
-[ext_resource type="Theme" uid="uid://cj4r7artl077k" path="res://ui/theme/default/day_show.tres" id="1_tub6f"]
+[ext_resource type="Theme" uid="uid://cj4r7artl077k" path="res://ui/theme/default/class_schedule/day_show.tres" id="1_tub6f"]
 
 [sub_resource type="Theme" id="Theme_83gp6"]
 

@@ -8,5 +8,6 @@ alignment = 1
 context_menu_enabled = false
 emoji_menu_enabled = false
 middle_mouse_paste_enabled = false
+select_all_on_focus = true
 caret_blink = true
 script = ExtResource("1_o7boy")

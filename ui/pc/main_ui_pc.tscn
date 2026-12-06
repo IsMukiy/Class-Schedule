@@ -1,12 +1,16 @@
 [gd_scene format=3 uid="uid://der8hpmurji7u"]
 
-[ext_resource type="Theme" uid="uid://cswhuscgwolxr" path="res://ui/theme/default/main_title.tres" id="1_0co4m"]
+[ext_resource type="Theme" uid="uid://cswhuscgwolxr" path="res://ui/theme/default/class_schedule/main_title.tres" id="1_0co4m"]
 [ext_resource type="Script" uid="uid://dpmyis4hhu6ig" path="res://ui/pc/main_ui_pc.gd" id="1_sxohi"]
 [ext_resource type="Theme" uid="uid://bsmtvl06kt2ok" path="res://ui/theme/default/tab.tres" id="2_f5axm"]
 [ext_resource type="Script" uid="uid://c7uppmpo2y826" path="res://ui/pc/class_schedule/class_schedule.gd" id="3_i07t3"]
 [ext_resource type="PackedScene" uid="uid://cwgv70y13ccgc" path="res://ui/pc/class_schedule/day_show_pc.tscn" id="3_m5m0m"]
 [ext_resource type="PackedScene" uid="uid://bjc7vivyy73vx" path="res://ui/pc/class_schedule/class_popup_menu_pc.tscn" id="4_homh6"]
 [ext_resource type="PackedScene" uid="uid://djbr7gbliu0g4" path="res://ui/pc/class_schedule/class_tile_pc.tscn" id="5_homh6"]
+
+[sub_resource type="Theme" id="Theme_i07t3"]
+Label/colors/font_color = Color(0, 0, 0, 1)
+Label/font_sizes/font_size = 50
 
 [node name="MainUI-PC" type="PanelContainer" unique_id=756687442]
 anchors_preset = -1
@@ -53,6 +57,7 @@ layout_mode = 2
 
 [node name="DayShow-PC" parent="TabContainer/ClassSchedule/MarginContainer/VBoxContainer" unique_id=1983958517 instance=ExtResource("3_m5m0m")]
 layout_mode = 2
+theme = SubResource("Theme_i07t3")
 
 [node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/ClassSchedule/MarginContainer/VBoxContainer" unique_id=299992848]
 custom_minimum_size = Vector2(1100, 950)
