@@ -111,7 +111,6 @@ func edit_class_name() -> void: ## 使这个 Tile 进入编辑课程名称
 	if has_node("CenterContainer/VBoxContainer/TextEdit"): # 如果存在输入框，则先移除旧的，再加入新的
 		get_node("CenterContainer/VBoxContainer/TextEdit").call_deferred("stop_editing") # 这个 call_deferred() 很重要，如果同步执行的话 await 根本来不及收 text_edit_removed
 		await text_edit_removed
-		print("stop wait")
 	
 	StatusManager.is_editing = true
 	
@@ -144,7 +143,6 @@ func edit_teacher_name() -> void: ## 使这个 Tile 进入编辑教师名称
 	if has_node("CenterContainer/VBoxContainer/TextEdit"): # 如果存在输入框，则先移除旧的，再加入新的
 		get_node("CenterContainer/VBoxContainer/TextEdit").call_deferred("stop_editing") # 这个 call_deferred() 很重要，如果同步执行的话 await 根本来不及收 text_edit_removed
 		await text_edit_removed
-		print("stop wait")
 	
 	StatusManager.is_editing = true
 	
