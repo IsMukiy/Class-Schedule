@@ -21,6 +21,8 @@ func init_and_show(tile_position:Vector2i) -> void:
 		self.position.y -= self.size.y
 	
 	self.show()
+	
+	StatusManager.current_focus_tile = tile_position
 
 
 func _on_index_pressed(index: int) -> void:
@@ -45,3 +47,7 @@ func _on_index_pressed(index: int) -> void:
 			return
 		
 		tile.edit_teacher_name()
+
+
+func _on_popup_hide() -> void:
+	StatusManager.current_focus_tile = Vector2i(-1,-1)

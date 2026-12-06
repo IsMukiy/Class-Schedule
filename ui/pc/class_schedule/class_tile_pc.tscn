@@ -1,24 +1,19 @@
 [gd_scene format=3 uid="uid://djbr7gbliu0g4"]
 
 [ext_resource type="Script" uid="uid://c80s56n8xm57x" path="res://ui/pc/class_schedule/class_tile_pc.gd" id="1_hq5wh"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_83gp6"]
-bg_color = Color(0.35063544, 0.608793, 0.9295738, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 3
-border_color = Color(0, 0, 0, 1)
+[ext_resource type="StyleBox" uid="uid://b5tdhtw5m2cex" path="res://ui/theme/default/class_schedule/class_tile/class_tile_not_selected.tres" id="2_6mvqy"]
+[ext_resource type="StyleBox" uid="uid://ctnwctl10ohn4" path="res://ui/theme/default/class_schedule/class_tile/class_tile_selected.tres" id="2_ajeue"]
 
 [node name="Class-Tile-PC" type="PanelContainer" unique_id=1633656310]
 custom_minimum_size = Vector2(150, 150)
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("1_hq5wh")
+not_selected_panel = ExtResource("2_6mvqy")
+selected_panel = ExtResource("2_ajeue")
 
 [node name="Panel" type="Panel" parent="." unique_id=205848975]
 layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_83gp6")
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=455535017]
 layout_mode = 2
